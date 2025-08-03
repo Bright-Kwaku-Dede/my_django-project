@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.vscode/
+
+# Django specific
+*.log
+*.pot
+__pycache__/
+/static_files/
+media/
+db.sqlite3
+
+# Development-only settings
+myproject/settings.py
